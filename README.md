@@ -36,10 +36,11 @@ I'm **Sri Hasini Sripada**, a Computer Science and Engineering undergraduate at 
 I'm passionate about problem-solving, software engineering and exploring the intersection of development and artificial intelligence. I enjoy learning new technologies, participating in hackathons and working on meaningful real-world applications.
 
 - 🎓 B.Tech Computer Science & Engineering | CGPA: **9.55/10**
-- 💻 Competitive Programming & Data Structures and Algorithms
+- 💻 Competitive Programmer & Data Structures and Algorithms Enthusiast
 - 🌐 Interested in Full-Stack Development and Software Engineering
 - 🤖 Exploring Machine Learning, Deep Learning and Agentic AI
-- 🔬 Research internship experience in Medical Image Fusion
+- 📄 Published journal paper on **Deep Learning Based Medical Image Fusion**
+- 🔬 Research internship experience in Deep Learning and Medical Image Processing
 - 🚀 Interested in innovation, entrepreneurship and technical leadership
 - 🤝 Open to internships, collaborations and learning opportunities
 
@@ -82,6 +83,7 @@ I'm passionate about problem-solving, software engineering and exploring the int
 | Codeforces | 160+ Problems | 986 |
 | GeeksforGeeks | 140+ Problems | — |
 | HackerRank | 5★ in C, C++ & Problem Solving | — |
+| HackerRank | 3★ in Java & Python | — |
 | GitHub | 1,000+ Commits | — |
 
 <div align="center">
@@ -135,10 +137,11 @@ Technologies I have worked with or am actively developing my skills in.
 <img src="https://skillicons.dev/icons?i=python,sklearn,pytorch&theme=dark"/>
 </p>
 
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Deep Learning](https://img.shields.io/badge/Deep_Learning-FF6F00?style=for-the-badge)
-![Agentic AI](https://img.shields.io/badge/Agentic_AI-412991?style=for-the-badge)
+![Computer Vision](https://img.shields.io/badge/Computer_Vision-5C3EE8?style=for-the-badge)
+![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Agentic AI](https://img.shields.io/badge/Exploring_Agentic_AI-412991?style=for-the-badge)
 
 ### Tools, Platforms & Deployment
 
@@ -162,13 +165,67 @@ Technologies I have worked with or am actively developing my skills in.
 ![CN](https://img.shields.io/badge/Computer_Networks-049FD9?style=for-the-badge)
 ![Problem Solving](https://img.shields.io/badge/Problem_Solving-2EA44F?style=for-the-badge)
 
+<!-- ================= RESEARCH & PUBLICATION ================= -->
+
+## 📚 Research & Journal Publication
+
+### Deep Learning Based Medical Image Fusion
+
+![Status](https://img.shields.io/badge/Journal_Paper-Published-2EA44F?style=for-the-badge)
+![Research](https://img.shields.io/badge/Research-Deep_Learning-B91C1C?style=for-the-badge)
+![Domain](https://img.shields.io/badge/Domain-Medical_Imaging-007ACC?style=for-the-badge)
+
+A research project focused on deep learning-based multimodal medical image fusion using **AMTF-Net (Attention-Guided Multi-Scale Transformer Fusion Network)** to combine complementary information from CT and MRI images.
+
+The research explores attention mechanisms, multi-scale feature extraction and transformer-based architectures to improve the quality and informativeness of fused medical images.
+
+**Research Areas:**
+
+- Multimodal Medical Image Fusion
+- Medical Image Preprocessing
+- Dual-Branch Multi-Scale CNN
+- Cross-Modal Transformer Architecture
+- Attention-Guided Adaptive Feature Fusion
+- Explainable Artificial Intelligence (XAI)
+- Image Fusion Evaluation
+
+**Publication Status:** Published as a journal paper.
+
+**Research Internship:** Aditya University.
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python,pytorch&theme=dark"/>
+</p>
+
+![CNN](https://img.shields.io/badge/CNN-FF6F00?style=flat-square)
+![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=flat-square)
+![Medical Imaging](https://img.shields.io/badge/Medical_Image_Processing-007ACC?style=flat-square)
+![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black)
+
+<!-- Add the journal publication URL or DOI here when available. -->
+
 <!-- ================= PROJECTS ================= -->
 
 ## 🚀 Featured Projects
 
-### Intelligent Railway Travel Assistant
+### 01. Deep Learning Based Medical Image Fusion
+
+A research-oriented medical image fusion system using attention-guided multi-scale transformer technology to combine CT and MRI medical images.
+
+**Highlight:** Published journal paper.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-FF6F00?style=flat-square)
+![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=flat-square)
+
+---
+
+### 02. Intelligent Railway Travel Assistant
 
 A railway assistance platform integrating train search, live train tracking, PNR status, seat availability and machine learning-based predictions for waiting-list confirmation and train delays.
+
+**Highlight:** Reached the final round of Innovahack 2026.
 
 ![NodeJS](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
@@ -181,7 +238,7 @@ A railway assistance platform integrating train search, live train tracking, PNR
 
 ---
 
-### Real-Time Chat Application
+### 03. Real-Time Chat Application
 
 A MERN-based messaging application featuring JWT authentication, real-time communication, online/offline presence, typing indicators and message read receipts.
 
@@ -193,7 +250,7 @@ A MERN-based messaging application featuring JWT authentication, real-time commu
 
 ---
 
-### Smart Disease Prediction System
+### 04. Smart Disease Prediction System
 
 A machine learning-based risk screening application using an ensemble of Logistic Regression, Random Forest, SVM and KNN models for diabetes, heart and liver diseases.
 
@@ -204,7 +261,7 @@ A machine learning-based risk screening application using an ensemble of Logisti
 
 ---
 
-### Online Shopping Cart Simulation — ShopVibe
+### 05. Online Shopping Cart Simulation — ShopVibe
 
 A Java desktop application supporting product browsing, cart management, order workflows and administrator-side inventory management.
 
@@ -218,7 +275,7 @@ A Java desktop application supporting product browsing, cart management, order w
 <div align="center">
 
 <a href="https://github.com/Sri-Hasini?tab=repositories">
-<img src="https://img.shields.io/badge/View_All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Explore_All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
@@ -227,20 +284,14 @@ A Java desktop application supporting product browsing, cart management, order w
 
 ## 💼 Experience
 
-### Summer Intern — Aditya University
+| Role | Organization | Duration |
+|:---|:---|:---|
+| Summer Intern | Aditya University | May 2026 – June 2026 |
+| Technical Intern | Technical Hub Pvt. Ltd. | November 2024 – May 2025 |
 
-**May 2026 – June 2026**
+**Aditya University:** Contributed to research on deep learning-based medical image fusion using AMTF technology, exploring multimodal image processing and deep learning workflows.
 
-- Contributed to a research project on Deep Learning Based Medical Image Fusion using AMTF technology.
-- Explored multimodal medical image fusion, deep learning workflows and image processing techniques.
-
-### Technical Intern — Technical Hub Pvt. Ltd.
-
-**November 2024 – May 2025**
-
-- Developed frontend development and problem-solving skills.
-- Strengthened DSA fundamentals through consistent coding practice.
-- Designed and developed a responsive personal portfolio website.
+**Technical Hub:** Strengthened frontend development, Data Structures and Algorithms, and problem-solving skills while developing a responsive personal portfolio website.
 
 <!-- ================= EDUCATION ================= -->
 
@@ -248,47 +299,25 @@ A Java desktop application supporting product browsing, cart management, order w
 
 | Qualification | Institution | Performance |
 |:---|:---|:---:|
-| B.Tech — Computer Science & Engineering (2025–2028) | Aditya University | 9.55 CGPA |
-| Diploma — Computer Science & Engineering (2022–2025) | Aditya Polytechnic College | 97.2% |
-| Secondary School (2022) | III BN APSP EM High School | 97.5% |
+| B.Tech — Computer Science & Engineering (2025–2028) | Aditya University | **9.55 CGPA** |
+| Diploma — Computer Science & Engineering (2022–2025) | Aditya Polytechnic College | **97.2%** |
+| Secondary School (2022) | III BN APSP EM High School | **97.5%** |
 
 <!-- ================= ACHIEVEMENTS ================= -->
 
 ## 🏆 Achievements & Activities
 
+- Published a journal paper on **Deep Learning Based Medical Image Fusion**.
 - Branch Topper among approximately 700 students — B.Tech 3rd Semester.
 - Branch Top 2 — B.Tech 4th Semester.
 - School Topper — SSC.
+- Solved 2,750+ problems across competitive programming platforms.
 - 1,000+ GitHub commits documenting coding practice and projects.
 - Innovahack 2026 — National-level hackathon final round.
 - HackSprint — GeeksforGeeks × Google Cloud — Top 40 among 150 teams.
 - Smart India Hackathon 2025 — Qualified for the internal round.
 - Adobe India Hackathon — Participant, 2025 & 2026.
 - Smart Interviews Campus Ambassador — 2025.
-
-<!-- ================= CERTIFICATIONS ================= -->
-
-## 📜 Certifications
-
-- Oracle Database Foundations
-- HackerRank — Problem Solving (Intermediate)
-- HackerRank — Java (Basic)
-- HackerRank — CSS (Basic)
-- CodeChef — SQL & C
-- Coursera — AI for Everyone
-- Coursera — Agile Software Engineering
-- Power BI
-
-<!-- ================= CURRENTLY LEARNING ================= -->
-
-## 🌱 Currently Learning & Exploring
-
-- Advanced Data Structures and Algorithms
-- Competitive Programming
-- Full-Stack Software Development
-- Agentic AI and Intelligent Workflows
-- System Design and Software Architecture
-- Technical Communication and Leadership
 
 <!-- ================= GITHUB STATISTICS ================= -->
 
@@ -326,13 +355,13 @@ A Java desktop application supporting product browsing, cart management, order w
 
 <div align="center">
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Sri-Hasini&theme=github_dark"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Sri-Hasini&theme=github_dark" alt="Repositories Per Language"/>
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Sri-Hasini&theme=github_dark"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Sri-Hasini&theme=github_dark" alt="Most Committed Languages"/>
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Sri-Hasini&theme=github_dark"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Sri-Hasini&theme=github_dark" alt="Profile Statistics"/>
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Sri-Hasini&theme=github_dark&utcOffset=5.5"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Sri-Hasini&theme=github_dark&utcOffset=5.5" alt="Productive Time"/>
 
 </div>
 
@@ -352,6 +381,18 @@ Always open to learning, exchanging ideas, connecting with fellow developers and
 </a>
 <a href="https://github.com/Sri-Hasini">
 <img src="https://skillicons.dev/icons?i=github"/>
+</a>
+
+<br/><br/>
+
+<a href="https://leetcode.com/u/Sri_hasini_29/">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+<a href="https://www.codechef.com/users/sri_hasini_29">
+<img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
+</a>
+<a href="https://codeforces.com/profile/srihasinisripada">
+<img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/>
 </a>
 
 <br/><br/>
